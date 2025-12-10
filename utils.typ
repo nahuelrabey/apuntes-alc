@@ -27,11 +27,18 @@
   "Demostración",
 )
 
+#let ex = thmbox(
+  "ejercicio",
+  "Ejercicio"
+)
+
 #let gl = $lambda$
 #let ga = $alpha$
 #let gb = $beta$
 #let xx = $times$
 
 #let span(b) = $lr(chevron.l #b chevron.r)$
+#let cnj(b) = $overline(#b)$
 #let prose(key) = cite(key, form: "prose")
 #let author(key) = cite(key, form: "author")
+
