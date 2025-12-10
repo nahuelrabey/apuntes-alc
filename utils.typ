@@ -31,6 +31,10 @@
   "ejercicio",
   "Ejercicio"
 )
+#let ejemplo = thmbox(
+  "ejemplo",
+  "Ejemplo",
+)
 
 #let gl = $lambda$
 #let ga = $alpha$
