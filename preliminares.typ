@@ -7,6 +7,7 @@
 #set heading(numbering: "1.")
 
 = Preliminares
+Se utilizaran los apuntes de #prose(<jeronimo2008algebra>), a no ser que se indique lo contrario
 
 == Cuerpos
 
