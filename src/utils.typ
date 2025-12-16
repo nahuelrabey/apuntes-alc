@@ -41,8 +41,11 @@
 #let gb = $beta$
 #let xx = $times$
 
-#let span(b) = $lr(chevron.l #b chevron.r)$
+#let span(..elements) = $lr(chevron.l #elements.pos().join(", ") chevron.r)$
 #let cnj(b) = $overline(#b)$
 #let prose(key) = cite(key, form: "prose")
 #let author(key) = cite(key, form: "author")
 
+$
+  #span()
+$
